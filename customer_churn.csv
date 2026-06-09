@@ -1,0 +1,13 @@
+Gender,Age,MonthlyCharges,Tenure,Churn
+Male,25,500,12,No
+Female,35,800,24,No
+Male,45,1200,6,Yes
+Female,30,600,18,No
+Male,50,1500,3,Yes
+Female,28,700,20,No
+Male,40,1100,5,Yes
+Female,33,900,15,No
+Male,55,1600,2,Yes
+Female,29,650,22,No
+Male,48,1300,4,Yes
+Female,31,750,19,No
